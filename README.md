@@ -1,9 +1,3 @@
-# AI Model Experiment & Evaluation
-
-Revisi ini mengikuti kode asli `starter_notebook.ipynb`. Yang dilengkapi hanya
-bagian kosong dan TODO: Problem Statement, penjelasan prompt, normalisasi
-prediksi LLM, tabel perbandingan, analisis, dan rekomendasi.
-
 ## Problem statement dan dataset
 
 Tujuannya mengklasifikasikan sentimen ulasan e-commerce menjadi `positif` atau
