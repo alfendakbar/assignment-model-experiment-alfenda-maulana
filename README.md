@@ -4,15 +4,6 @@ Revisi ini mengikuti kode asli `starter_notebook.ipynb`. Yang dilengkapi hanya
 bagian kosong dan TODO: Problem Statement, penjelasan prompt, normalisasi
 prediksi LLM, tabel perbandingan, analisis, dan rekomendasi.
 
-## Kode yang dipertahankan
-
-Kode model mengikuti starter. Penyesuaian hanya pada path dataset menjadi
-`../data/customer_reviews_sentiment.csv`, isian normalisasi pada posisi TODO,
-dan satu cell baru untuk tabel Section 6.3.
-`train_test_split(test_size=0.2, random_state=42, stratify=y)`,
-`TfidfVectorizer()`, `LogisticRegression()`, `gemini-2.0-flash`, prompt,
-`temperature=0.2`, dan kode evaluasi bawaan tidak diubah.
-
 ## Problem statement dan dataset
 
 Tujuannya mengklasifikasikan sentimen ulasan e-commerce menjadi `positif` atau
