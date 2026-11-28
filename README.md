@@ -25,7 +25,7 @@ model dan temperature yang sudah ditetapkan dalam starter.
 | Model | Accuracy | Precision macro | Recall macro | F1 macro |
 | --- | --- | --- | --- | --- |
 | Model klasik | 1,00 | 1,00 | 1,00 | 1,00 |
-| Gemini API | Belum tersedia | Belum tersedia | Belum tersedia | Belum tersedia |
+| Gemini API | 1,00 | 1,00 | 1,00 | 1,00 |
 
 Accuracy 1,00 berarti seluruh 40 ulasan test diprediksi benar. Precision macro
 1,00 menunjukkan prediksi kedua kelas tepat; recall macro 1,00 menunjukkan semua
